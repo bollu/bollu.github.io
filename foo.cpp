@@ -45,7 +45,7 @@ ostream &operator<<(ostream &o, const pair<T1, T2> &p) {
 namespace automata {
 struct Node {
   int len;    // length of longest string in equivalence class
-  int minend; // minimum ending position of occurence
+  int minend; // minimum ending position of occurrence
 
   Node *smol;
   map<char, Node *> beeg;
